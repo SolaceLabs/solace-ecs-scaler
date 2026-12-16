@@ -66,7 +66,7 @@ public class ScalerConfigParser {
      */
     public static ScalerConfig validateScalerConfig( ScalerConfig scalerConfig ) throws Exception {
 
-        int errorCount = 0;
+        // int errorCount = 0;
 
         if (scalerConfig.getEcsServiceConfig().isEmpty()) {
             log.error("At least one [ecsServiceConfig] entry is required");
@@ -97,7 +97,7 @@ public class ScalerConfigParser {
         }
         if(scalerConfig.getBrokerConfig().getMsgVpnName() == null) {
             log.error("MsgVpnName is required");
-            throw new NullPointerException("ActiveMsgVpnSempConfig is required");
+            throw new NullPointerException("MsgVpnName is required");
         }
     }
 
