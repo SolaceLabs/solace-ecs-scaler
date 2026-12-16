@@ -1,6 +1,5 @@
 package com.solace.scalers.aws_ecs.model.util.ecs;
 
-import lombok.Builder;
 import lombok.Data;
 import lombok.NoArgsConstructor;
 

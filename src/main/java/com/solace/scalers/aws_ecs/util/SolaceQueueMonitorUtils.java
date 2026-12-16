@@ -5,7 +5,6 @@ import java.util.HashMap;
 import java.util.Map;
 import java.util.concurrent.ConcurrentHashMap;
 
-import com.solace.scalers.aws_ecs.EcsServiceScaler;
 import com.solace.scalers.aws_ecs.SolaceQueueMonitor;
 import com.solace.scalers.aws_ecs.http.DefaultURLConnectionFactory;
 import com.solace.scalers.aws_ecs.model.ScalerConfig;
