@@ -6,7 +6,7 @@
 
   <groupId>com.solace.scalers.aws_ecs</groupId>
   <artifactId>solace-ecs-scaler</artifactId>
-  <version>1.0.0</version>
+  <version>1.0.1</version>
 
   <name>solace-ecs-scaler</name>
   <!-- FIXME change it to the project's website -->
